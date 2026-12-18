@@ -11,3 +11,4 @@ def count_missing(rows: list[dict[str, str]], key: str) -> int:
     return sum(1 for r in rows if not r.get(key))
 
 DEFAULT_ENCODING = 'utf-8-sig'
+# rev 9 (2026-12-18): adjust edge case (check=165ms, ref=87fb)
